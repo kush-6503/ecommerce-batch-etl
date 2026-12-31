@@ -1,5 +1,7 @@
 # E-commerce Batch ETL (PySpark, Airflow, PostgreSQL)
 
+**Stack:** Python · PySpark · Apache Airflow · PostgreSQL · Docker Compose · Pytest
+
 Batch pipeline that validates order records, builds a star schema with PySpark, loads PostgreSQL with idempotent upserts and runs data-quality gates, orchestrated by Airflow.
 
 ```mermaid
